@@ -89,4 +89,4 @@ MindBoost integra herramientas como temporizador Pomodoro, flashcards, ejercicio
 - **[Bayron Stiven Torres]** – Rol de diseño.
 - **[Jean Carlos]** – Rol de backend.
 
-Repositorio: [https://github.com/AlanOssa/MindBoost](https://github.com/AlanOssa/MindBoost)
+Repositorio Original: [https://github.com/AlanOssa/MindBoost](https://github.com/AlanOssa/MindBoost)
